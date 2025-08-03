@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ojobor Jude Ikechukwu - Web Developer" />
+  <title>Ojobor Jude Ikechukwu | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --primary: #003366;
+      --accent: #007acc;
+      --text: #333;
+      --bg: #f9f9f9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    main { padding: 2rem; }
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    @media (min-width: 900px) {
+      .container { flex-direction: row; }
+      aside {
+        flex: 1;
+        position: sticky;
+        top: 1rem;
+        align-self: flex-start;
+      }
+      article {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+    }
+    section {
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+    @keyframes fadeIn { to { opacity: 1; } }
+    section:hover { transform: scale(1.01); }
+    h1, h2 { color: var(--primary); }
+    ul { padding-left: 1.5rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .project {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+      background: #fdfdfd;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .contact-form button {
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .contact-form button:hover { background: var(--accent); }
+    .map {
+      margin-top: 2rem;
+      height: 300px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+     .scroll-link {
+      display: inline-block;
+      margin: 1rem auto;
+      padding: 0.5rem 1rem;
+      background: var(--primary);
+      color: white;
+      border-radius: 4px;
+      text-align: center;
+    }
+
+    .scroll-link:hover {
+      background: var(--accent);
+    }
+    
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 1rem;
+    }
+    @media (max-width: 600px) {
+      body { font-size: 1rem; }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+    <a href="#contact" class="scroll-link"><i class="fas fa-arrow-down"></i> Scroll to Contact</a>
+  <header role="banner" id="top">
+    <h1><i class="fas fa-user"></i> Ojobor Jude Ikechukwu</h1>
+    <p>Full-Stack Developer | Tech Educator | VA</p>
+    <nav role="navigation" aria-label="Main Navigation">
+      <a href="#about"><i class="fas fa-id-badge"></i> About</a>
+      <a href="#education"><i class="fas fa-graduation-cap"></i> Education</a>
+      <a href="#languages"><i class="fas fa-code"></i> Languages</a>
+      <a href="#certifications"><i class="fas fa-certificate"></i> Certifications</a>
+      <a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a>
+      <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <aside>
+        <section id="about">
+          <h2>About Me</h2>
+          <p>
+            I'm Ojobor Jude Ikechukwu, a full-stack developer passionate about secure, accessible, and inclusive software solutions. 
+            I specialize in Node.js, Express, MongoDB, PHP, and MySQL with real-world deployments in education, healthcare, and banking. 
+            I also support teams as a Virtual Assistant, SEO Content Creator, and Tech Trainer.
+          </p>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <p>B.Sc (Ed.) in Education / Computer Science<br>University of Nigeria, Nsukka (2016 – 2022)</p>
+          <a href="https://drive.google.com/uc?export=download&id=1VAP4qV0V1bA9bi3Kdi1WKxcv99LYWq4J
+" download><i class="fas fa-file-download"></i> Download My Updated CV</a>
+        </section>
+
+        <section id="languages">
+          <h2>Programming Languages & Tools</h2>
+          <ul>
+            <li><i class="fab fa-html5"></i> HTML, <i class="fab fa-css3-alt"></i> CSS, <i class="fab fa-js"></i> JavaScript</li>
+            <li><i class="fab fa-node"></i> Node.js, Express.js, MongoDB, Mongoose</li>
+            <li><i class="fab fa-php"></i> PHP, MySQL, SQL</li>
+            <li><i class="fas fa-cogs"></i> Git, GitHub, Render, Netlify, Vercel</li>
+            <li><i class="fas fa-network-wired"></i> JWT, REST API, EJS, MVC</li>
+          </ul>
+        </section>
+
+        <section id="certifications">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Software Development – Power Learn Africa (2024)</li>
+            <li>AI Career Essentials – ALX (2024)</li>
+            <li>English for IT 1 & 2 – Cisco/OpenEDG (2024)</li>
+            <li>Generative AI Skills – LinkedIn Learning (2024)</li>
+            <li>Career Skills in Software Development – LinkedIn (2024)</li>
+            <li>Frontend Dev Finalist – Udacity Advance Africa (2022)</li>
+            <li>N-TECH Training – NSIP (2019)</li>
+          </ul>
+        </section>
+      </aside>
+
+      <article>
+        <section id="projects">
+          <h2>Projects</h2>
+          <div class="project">
+           <h3><i class="fas fa-globe"></i> Lost & Found System</h3>
+            <p>
+            A secure full-stack web application for reporting and recovering lost items. 
+            Built with <strong>Node.js</strong>, <strong>Express.js</strong>, and <strong>MongoDB</strong>, 
+            featuring <strong>JWT authentication</strong> and <strong>role-based access control</strong> for users and administrators.
+            </p>
+            <a href="https://lost-found-system-jf1l.onrender.com/" target="_blank" rel="noopener">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+
+          <div class="project">
+            <h3><i class="fas fa-briefcase"></i> Foreign Banking Website <span style="font-size: 0.8em; color: #888;">(Ongoing)</span></h3>
+            <p>
+            A KYC-compliant, multilingual banking platform featuring <strong>secure transactions</strong>, 
+            <strong>personalized user dashboards</strong>, and <strong>internationalization support</strong>. 
+            Designed with a focus on <strong>regulatory compliance</strong>, <strong>robust security</strong>, 
+            and <strong>user-centered experience</strong>.
+            </p>
+            <p><strong>Tech Stack:</strong> PHP, MySQL, HTML5, CSS3, JavaScript</p>
+          </div>
+
+          <div class="project">
+            <h3><i class="fas fa-briefcase"></i> Smart Job Portal</h3>
+            <p>
+                A full-featured job portal built with <strong>Node.js</strong>, designed for both <strong>job seekers</strong> and 
+                <strong>recruiters</strong>. Includes <strong>dynamic job listings</strong>, <strong>advanced search filters</strong>, 
+                and role-based functionality to streamline the hiring process.
+            </p>
+            <a href="https://github.com/judeik/smart-job-portal" target="_blank" rel="noopener">
+                <i class="fab fa-github"></i> View on GitHub
+            </a>
+        </div>
+
+          <div class="project">
+            <h3><i class="fas fa-chart-line"></i> SmartBizStack Platform <span style="font-size: 0.8em; color: #888;">(Ongoing)</span></h3>
+            <p>
+                An <strong>AI-powered SaaS platform</strong> for MSMEs, built with <strong>React</strong>, <strong>Express</strong>, and <strong>MongoDB</strong>. 
+                Features include <strong>role-based access control (RBAC)</strong>, real-time <strong>business analytics dashboards</strong>, and scalable architecture to support small and growing enterprises.
+            </p>
+        </div>
+
+         <div class="project">
+  <h3><i class="fas fa-laptop-code"></i> E-Tutorial Platform <span style="font-size: 0.8em; color: #888;">(Ongoing)</span></h3>
+  <p>
+    A secure <strong>Learning Management System (LMS)</strong> that supports seamless online course delivery with 
+    <strong>multi-gateway checkout options</strong> (PayPal, Paystack, Bank Transfer), <strong>IP-based localization</strong>, 
+    and a dynamic <strong>student dashboard</strong> for course access and progress tracking.
+  </p>
+  <p><strong>Tech Stack:</strong> PHP, MySQL, Node.js, Express.js, MongoDB, JavaScript, HTML5, CSS3</p>
+  <a href="https://e-learning-platform-7qsk.onrender.com/" target="_blank" rel="noopener">
+    <i class="fas fa-external-link-alt"></i> Live Demo
+  </a>
+</div>
+
+
+          
+          <div class="project">
+            <h3><i class="fas fa-stethoscope"></i> Telemedicine App</h3>
+            <p>
+                Backend system developed with <strong>Node.js</strong> to facilitate <strong>secure patient appointment booking</strong> 
+                and <strong>medical record management</strong>. Implements RESTful APIs, data validation, and authentication for privacy and efficiency.
+            </p>
+            <a href="https://github.com/judeik/telemedicine" target="_blank" rel="noopener">
+                <i class="fab fa-github"></i> View on GitHub
+            </a>
+        </div>
+
+        <div class="project">
+  <h3><i class="fas fa-database"></i> Employee Secured Database</h3>
+  <p>
+    A full-stack application developed with <strong>PHP</strong> and <strong>MySQL</strong> to manage employee records securely. 
+    Features include <strong>role-based access control</strong>, <strong>robust authentication</strong>, and an admin dashboard for efficient data handling.
+  </p>
+  <p><strong>Tech Stack:</strong> PHP, MySQL, HTML5, CSS3, JavaScript</p>
+</div>
+
+<div class="project">
+  <h3><i class="fas fa-graduation-cap"></i> UNN Course Hosting Platform</h3>
+  <p>
+    A web-based <strong>e-learning platform</strong> built for the Department of Computer & Robotics Education, 
+    University of Nigeria. Supports <strong>course content delivery</strong>, <strong>student access control</strong>, and 
+    structured digital learning using <strong>PHP</strong> and <strong>MySQL</strong>.
+  </p>
+  <p><strong>Tech Stack:</strong> PHP, MySQL, HTML5, CSS3, JavaScript</p>
+</div>
+
+        
+<!-- Contact Form update -->
+        <section id="contact">
+          <h2>Contact Me</h2>
+          <form class="contact-form" action="mailto:ojoborjudeik@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+
+            <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+
+          <div class="map" aria-label="Google Map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.995071801846!2d7.495446914719847!3d5.498116435235864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10426f29b0cb6b67%3A0x8129c4efb29b52a6!2sEnugu%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1690000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+
+          <a href="#top" class="scroll-link"><i class="fas fa-arrow-up"></i> Back to Top</a>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2025 Ojobor Jude Ikechukwu. All rights reserved. |
+      <a href="https://github.com/judeik" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+      <a href="https://www.linkedin.com/in/ojobor-jude-ik-292b9612b/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://web.facebook.com/godspowercomputers/" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+  
+    </p>
+  </footer>
+</body>
+</html>

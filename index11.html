@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ojobor Jude Ikechukwu - Full Stack Web Developer" />
+  <title>Ojobor Jude Ikechukwu | Portfolio</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* === Global Variables and Reset === */
+    :root {
+      --primary: #003366;
+      --accent: #007acc;
+      --text: #333;
+      --bg: #f9f9f9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* === Header and Navigation === */
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+    }
+    nav a:hover { color: var(--accent); }
+
+    /* === Layout and Container === */
+    main { padding: 2rem; }
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    @media (min-width: 900px) {
+      .container { flex-direction: row; }
+      aside { flex: 1; position: sticky; top: 1rem; }
+      article { flex: 2; display: flex; flex-direction: column; gap: 2rem; }
+    }
+
+    /* === Sections and Animation === */
+    section {
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+    @keyframes fadeIn { to { opacity: 1; } }
+    section:hover { transform: scale(1.01); }
+
+    /* === Typography and Lists === */
+    h1, h2 { color: var(--primary); }
+    ul { padding-left: 1.5rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* === Project Cards === */
+    .project {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+      background: #fdfdfd;
+    }
+
+    /* === Contact Form === */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .contact-form button {
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .contact-form button:hover { background: var(--accent); }
+
+    /* === Google Map Styling === */
+    .map {
+      margin-top: 2rem;
+      height: 300px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    /* === Footer === */
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- === Site Header with Navigation === -->
+  <header role="banner">
+    <h1><i class="fas fa-user"></i> Ojobor Jude Ikechukwu</h1>
+    <p>Full-Stack Developer | Tech Educator | VA</p>
+    <nav role="navigation" aria-label="Main Navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#languages">Languages</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- === Sidebar with About, Education, Skills, and Certifications === -->
+      <aside>
+        <section id="about">
+          <h2>About Me</h2>
+          <p>I'm Jude, a full-stack developer passionate about secure, scalable, and user-focused digital solutions. I build web apps using Node.js, MongoDB, PHP, MySQL and contribute to education and open-source communities.</p>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <p>B.Sc (Ed.) in Education / Computer Science<br>University of Nigeria, Nsukka (2016–2022)</p>
+          <a href="https://drive.google.com/uc?export=download&id=1VAP4qV0V1bA9bi3Kdi1WKxcv99LYWq4J" target="_blank" rel="noopener">
+            <i class="fas fa-file-download"></i> Download My Updated CV
+          </a>
+        </section>
+
+        <section id="languages">
+          <h2>Languages & Tools</h2>
+          <ul>
+            <li>HTML, CSS, JavaScript, PHP</li>
+            <li>Node.js, Express.js, MongoDB, MySQL</li>
+            <li>REST APIs, EJS, Bootstrap, Git, JWT</li>
+          </ul>
+        </section>
+
+        <section id="certifications">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Software Development – Power Learn Africa (2024)</li>
+            <li>AI Career Essentials – ALX (2024)</li>
+            <li>Generative AI Skills – LinkedIn Learning (2024)</li>
+            <li>English for IT 1 & 2 – Cisco/OpenEDG (2024)</li>
+            <li>Frontend Dev Finalist – Udacity (2022)</li>
+            <li>N-TECH Training – NSIP (2019)</li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- === Main Article Content: Projects & Contact === -->
+      <article>
+        <section id="projects">
+          <h2>Projects</h2>
+
+          <!-- Individual project cards with titles, descriptions, and links -->
+          <div class="project">
+            <h3><i class="fas fa-globe"></i> Lost & Found System</h3>
+            <p>Web app for managing and recovering lost items. Built using Node.js, Express, MongoDB with JWT Auth.</p>
+            <a href="https://lost-found-system-jf1l.onrender.com/" target="_blank">Live Demo</a>
+          </div>
+
+          <div class="project">
+            <h3><i class="fas fa-lock"></i> User Authentication System</h3>
+            <p>Secure login system with JWT, Express, MongoDB and form validation.</p>
+            <a href="https://github.com/judeik/week-8-user-authentication" target="_blank">View on GitHub</a>
+          </div>
+
+          <div class="project">
+            <h3><i class="fas fa-briefcase"></i> Smart Job Portal</h3>
+            <p>Node.js-based portal for job seekers and recruiters with dynamic listings and search filters.</p>
+            <a href="https://github.com/judeik/smart-job-portal" target="_blank">View on GitHub</a>
+          </div>
+
+         <div class="project">
+            <h3><i class="fas fa-stethoscope"></i> Telemedicine App</h3>
+            <p>
+                Backend system developed with <strong>Node.js</strong> to facilitate <strong>secure patient appointment booking</strong> 
+                and <strong>medical record management</strong>. Implements RESTful APIs, data validation, and authentication for privacy and efficiency.
+            </p>
+            <a href="https://github.com/judeik/telemedicine" target="_blank" rel="noopener">
+                <i class="fab fa-github"></i> View on GitHub
+            </a>
+        </div>
+        
+
+          <div class="project">
+            <h3>SmartBizStack</h3>
+            <p>AI-powered SaaS platform to help African MSMEs digitize business operations with analytics and JWT-secured roles.</p>
+          </div>
+
+          <div class="project">
+            <h3>E-Tutorial Platform</h3>
+            <p>Secure LMS with PayPal, Paystack checkout, IP-based language/currency detection, and student dashboards.</p>
+          </div>
+        </section>
+
+        <!-- === Contact Form Section === -->
+        <section id="contact">
+          <h2>Contact Me</h2>
+          <form class="contact-form" aria-label="Contact form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+
+          <!-- === Embedded Google Map of Enugu === -->
+          <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.995071801846!2d7.495446914719847!3d5.498116435235864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10426f29b0cb6b67%3A0x8129c4efb29b52a6!2sEnugu%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1690000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- === Site Footer === -->
+  <footer>
+    <p>
+      &copy; 2025 Ojobor Jude Ikechukwu. All rights reserved. |
+      <a href="https://github.com/judeik" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+      <a href="https://www.linkedin.com/in/ojobor-jude-ik-292b9612b/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </p>
+  </footer>
+</body>
+</html>

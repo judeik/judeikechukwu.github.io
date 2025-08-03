@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ojobor Jude Ikechukwu - Web Developer" />
+  <title>Ojobor Jude Ikechukwu | Portfolio</title>
+  <!-- Importing a professional open-source icon font -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-xxxxx" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --primary: #003366;
+      --accent: #007acc;
+      --text: #333;
+      --bg: #f9f9f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      transition: background 0.3s ease;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: scale(1.01);
+    }
+
+    h1, h2 {
+      color: var(--primary);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .project {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+      background: white;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .project:hover {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form label {
+      display: block;
+      margin-top: 1rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.25rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      transition: border-color 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    .contact-form button {
+      margin-top: 1rem;
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: var(--accent);
+    }
+
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <h1><i class="fas fa-user"></i> Ojobor Jude Ikechukwu</h1>
+    <p>Web Developer | Tech Enthusiast</p>
+    <nav role="navigation" aria-label="Main Navigation">
+      <!-- These links help users navigate different sections of the page -->
+      <a href="#about"><i class="fas fa-id-badge"></i> About</a>
+      <a href="#education"><i class="fas fa-graduation-cap"></i> Education</a>
+      <a href="#languages"><i class="fas fa-code"></i> Languages</a>
+      <a href="#interests"><i class="fas fa-lightbulb"></i> Interests</a>
+      <a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a>
+      <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>Hello! I'm Jude, a dedicated web developer passionate about building accessible and user-friendly websites. I believe technology should empower everyone.</p>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Educational Background</h2>
+      <p>BSc in Computer Science, University of Nigeria, Nsukka</p>
+      <a href="cv.pdf" download><i class="fas fa-file-download"></i> Download My CV</a>
+    </section>
+
+    <section id="languages" aria-labelledby="languages-heading">
+      <h2 id="languages-heading">Programming Languages</h2>
+      <ul>
+        <li><i class="fab fa-html5"></i> HTML</li>
+        <li><i class="fab fa-css3-alt"></i> CSS</li>
+        <li><i class="fab fa-js"></i> JavaScript</li>
+        <li><i class="fab fa-python"></i> Python</li>
+      </ul>
+    </section>
+
+    <section id="interests" aria-labelledby="interests-heading">
+      <h2 id="interests-heading">Interests</h2>
+      <ul>
+        <li>Building accessible websites</li>
+        <li>Frontend development</li>
+        <li>Tech education</li>
+        <li>Open-source contributions</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="project">
+        <h3><i class="fas fa-laptop-code"></i> Responsive Blog Website</h3>
+        <p>A simple blog layout with mobile responsiveness and accessible structure.</p>
+        <a href="https://github.com/judeike/blog-project"><i class="fab fa-github"></i> View on GitHub</a>
+      </div>
+      <div class="project">
+        <h3><i class="fas fa-tasks"></i> Todo List App</h3>
+        <p>A to-do list web app built using JavaScript and localStorage.</p>
+        <a href="https://github.com/judeike/todo-app"><i class="fab fa-github"></i> View on GitHub</a>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <!-- Accessible form with properly labeled fields -->
+      <form class="contact-form" aria-label="Contact form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer role="contentinfo">
+    <p>&copy; 2025 Ojobor Jude Ikechukwu. All rights reserved.</p>
+  </footer>
+</body>
+</html>

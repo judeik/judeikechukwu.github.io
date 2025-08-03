@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ojobor Jude Ikechukwu - Web Developer" />
+  <title>Ojobor Jude Ikechukwu | Portfolio</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-xxxxx" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --primary: #003366;
+      --accent: #007acc;
+      --text: #333;
+      --bg: #f9f9f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      transition: background 0.3s ease;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--accent);
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    main {
+      padding: 7rem 2rem 2rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    @media (min-width: 900px) {
+      .container {
+        flex-direction: row;
+      }
+
+      aside {
+        flex: 1;
+        position: sticky;
+        top: 6rem;
+        align-self: flex-start;
+        height: fit-content;
+      }
+
+      article {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+    }
+
+    section {
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease, opacity 1s ease;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    section:hover {
+      transform: scale(1.01);
+    }
+
+    h1, h2 {
+      color: var(--primary);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .project {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+      background: #fdfdfd;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .project:hover {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact-form label {
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      transition: border-color 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    .contact-form button {
+      background: var(--primary);
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: var(--accent);
+    }
+
+    .map {
+      margin-top: 2rem;
+      height: 300px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 1rem;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+    }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('nav a');
+      const toggleBtn = document.getElementById('menu-toggle');
+      const navContainer = document.querySelector('.nav-links');
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + id) {
+                  link.classList.add('active');
+                }
+              });
+            }
+          });
+        },
+        {
+          threshold: 0.6
+        }
+      );
+
+      sections.forEach(section => {
+        observer.observe(section);
+      });
+
+      toggleBtn.addEventListener('click', () => {
+        navContainer.classList.toggle('active');
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Ojobor Jude Ikechukwu</h1>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#languages">Languages</a>
+      <a href="#interests">Interests</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <!-- Main content and sections remain unchanged -->
+  <main>
+    <div class="container">
+      <aside>
+        <section id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Me</h2>
+          <p>Hello! I'm Jude, a dedicated web developer passionate about building accessible and user-friendly websites. I believe technology should empower everyone.</p>
+        </section>
+
+        <section id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading">Educational Background</h2>
+          <p>BSc in Computer Science, University of Nigeria, Nsukka</p>
+          <a href="cv.pdf" download><i class="fas fa-file-download"></i> Download My CV</a>
+        </section>
+
+        <section id="languages" aria-labelledby="languages-heading">
+          <h2 id="languages-heading">Programming Languages</h2>
+          <ul>
+            <li><i class="fab fa-html5"></i> HTML</li>
+            <li><i class="fab fa-css3-alt"></i> CSS</li>
+            <li><i class="fab fa-js"></i> JavaScript</li>
+            <li><i class="fab fa-python"></i> Python</li>
+          </ul>
+        </section>
+      </aside>
+
+      <article>
+        <section id="interests" aria-labelledby="interests-heading">
+          <h2 id="interests-heading">Interests</h2>
+          <ul>
+            <li>Building accessible websites</li>
+            <li>Frontend development</li>
+            <li>Tech education</li>
+            <li>Open-source contributions</li>
+          </ul>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Projects</h2>
+          <div class="project">
+            <h3><i class="fas fa-laptop-code"></i> Responsive Blog Website</h3>
+            <p>A simple blog layout with mobile responsiveness and accessible structure.</p>
+            <a href="https://github.com/judeike/blog-project"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+          <div class="project">
+            <h3><i class="fas fa-tasks"></i> Todo List App</h3>
+            <p>A to-do list web app built using JavaScript and localStorage.</p>
+            <a href="https://github.com/judeike/todo-app"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact Me</h2>
+          <form class="contact-form" aria-label="Contact form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+
+          <div class="map" aria-label="Google Map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.995071801846!2d7.495446914719847!3d5.498116435235864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10426f29b0cb6b67%3A0x8129c4efb29b52a6!2sEnugu%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1690000000000"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer role="contentinfo">
+    <p>&copy; 2025 Ojobor Jude Ikechukwu. All rights reserved.</p>
+  </footer>
+</body>
+</html>
